@@ -11,7 +11,7 @@ I am a software developer based in India, focused on building scalable web and m
 - 🔭 **Currently Working On:** Building and scaling **[Tallow And Care Private Limited](#)**
 - 🌱 **Currently Learning:** Artificial Intelligence and Machine Learning
 - 💻 **Core Focus:** Full-Stack Web Development, Cross-Platform Mobile Apps, REST APIs, and System Automation
-- 📫 **Get in Touch:** [mohdvaleedhasan@gmail.com](mailto:mohdvaleedhasan@gmail.com) — Open to collaborations, technical discussions, and freelance/contract projects
+- 📫 **Get in Touch:** [mohdvaleedhasan@gmail.com](mailto:mohdvaleedhasan@gmail.com) - Open to collaborations, technical discussions, and freelance/contract projects
 - 😄 **Pronouns:** He/Him
 
 ---
