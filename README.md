@@ -8,9 +8,13 @@ I am a software developer based in India, focused on building scalable web and m
 
 ### 🚀 About Me
 
-- 🔭 **Currently Working On:** Building and scaling **[Tallow And Care Private Limited](#)**
-- 🌱 **Currently Learning:** Artificial Intelligence and Machine Learning
+- 🔭 **Currently Working On:** Building and scaling **[Tallow & Care Pvt. Ltd.](https://tallowandcare.in)** as CTO & Co-Founder
+- 🌱 **Currently Learning:** Artificial Intelligence, Machine Learning, and Generative AI
 - 💻 **Core Focus:** Full-Stack Web Development, Cross-Platform Mobile Apps, REST APIs, and System Automation
+- 📡 **Also Building:** IoT and embedded systems, including a LoRa-based offline communication system (published Indian patent application, research paper under review)
+- 🏆 **Achievements:** 8 hackathon wins, including 1st Prize at STEM-Sation 2025 and 2nd Prize at Sustain-a-thon 2025
+- 🛠️ **Tech Stack:** React, Node.js, Express, MongoDB, Flask, Flutter, ESP32
+- 💼 **LinkedIn:** [mohd-valeed](https://www.linkedin.com/in/mohd-valeed/)
 - 📫 **Get in Touch:** [mohdvaleedhasan@gmail.com](mailto:mohdvaleedhasan@gmail.com) - Open to collaborations, technical discussions, and freelance/contract projects
 - 😄 **Pronouns:** He/Him
 
